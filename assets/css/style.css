@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  color: white;
+  animation: color-change-5x 5s infinite alternate;
+}
+
+
+@keyframes color-change-5x {
+  0% {
+    background: #19dcea;
+  }
+
+  25% {
+    background: #b22cff;
+  }
+
+  50% {
+    background: #ea2222;
+  }
+
+  75% {
+    background: #f5be10;
+  }
+
+  100% {
+    background: #3bd80d;
+  }
+}
+
+.color-change-5x {
+  animation: color-change-5x 8s linear infinite both;
+}
+
+.fade-in-top {
+  animation: fade-in-top 1s  ease;
+}
+
+
+.container {
+  text-align: center;
+  padding: 32px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.18);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* Nivel 1 */
+.titulo {
+  animation: fade-in-top 0.5s ease;
+
+}
+@keyframes fade-in-top {
+  0% {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* Fin del nivel 1 */
+
+
+/* Nivel 2 */
+.subtitulo {
+
+  animation: fade-in-top 0.5s ease;
+  animation-delay: 1s;
+}
+
+/* Fin del nivel 2 */
+
+
+
+
+/* boton nivel 3 */
+
+
+
+@keyframes zoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+    
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes pulse {
+
+  0% { transform: scale(1); }
+ 50% { transform: scale(1.1); }
+ 100% { transform: scale(1); }
+  
+}
+
+
+.btn {
+  color: white;
+  background: blue;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3 ease;
+  animation: zoom 0.8 ease 2s forwards;
+  border-radius: 20px;
+  
+}
+
+.btn:hover {
+ transform: scale(1.2);
+ background: crimson;
+}
